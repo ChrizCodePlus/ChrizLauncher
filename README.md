@@ -28,7 +28,7 @@
 
 ## Why ChrizLauncher?
 
-Say you play Vanilla with friends and a Fabric modpack on your own. Both use Minecraft 1.21.1, but they need different files. Save each setup once, give it a name and an icon, then switch between them from the selector beside **Play**. Your next session starts with a choice instead of a trip through folders.
+Say you play Vanilla with friends and a Fabric modpack on your own. Both use Minecraft, but they need different files. Save each setup once, give it a name and an icon, then switch between them from the selector beside **Play**. Your next session starts with a choice instead of a trip through folders.
 
 ChrizLauncher 5.0.0 is a complete rewrite in **C# with Avalonia UI**. The redesigned menu keeps everyday actions close together. Start a game from Home, manage installations under Java Edition and find new content under Add-ons. The interface is available in **English, Spanish and French**.
 
